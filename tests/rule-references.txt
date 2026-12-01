@@ -4113,3 +4113,13 @@ https://twitter.com/th3_protoCOL/status/1480621526764322817
 https://www.splunk.com/en_us/blog/security/inno-setup-malware-redline-stealer-campaign.html
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks-create
 https://gtfobins.github.io/gtfobins/nawk/#shell
+https://learn.microsoft.com/en-us/dotnet/framework/tools/regasm-exe-assembly-registration-tool
+https://blog.eclecticiq.com/china-nexus-nation-state-actors-exploit-sap-netweaver-cve-2025-31324-to-target-critical-infrastructures
+https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-risks#new-country
+https://github.com/logangoins/Krueger/tree/main
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wbadmin-delete-systemstatebackup
+https://gtfobins.github.io/gtfobins/gcc/#shell
+https://www.group-ib.com/resources/threat-research/silence_2.0.going_global.pdf
+https://taggart-tech.com/evildeno/
+https://learn.microsoft.com/en-us/windows/win32/api/shobjidl_core/nn-shobjidl_core-iexecutecommand
+https://www.malwarebytes.com/blog/detections/pum-optional-nodispbackgroundpage
